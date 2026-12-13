@@ -5,6 +5,8 @@ Agent skills for [TourOfCalifornia.org](https://www.tourofcalifornia.org/), a gu
 | Skill | Use it when |
 |---|---|
 | [california-cycling-events](skills/california-cycling-events/SKILL.md) | Someone asks which California rides (gran fondos, centuries, double centuries) happen in a month or region, or how hard a ride or climb is |
+| [california-bike-climbs](skills/california-bike-climbs/SKILL.md) | Someone asks for the hardest climbs in a region, how a climb is rated, or which rides include it |
+| [california-hiking-mountaineering](skills/california-hiking-mountaineering/SKILL.md) | Someone asks about a California peak or route (fourteeners, technical climbs, hikes) and its difficulty |
 
 Install: `npx skills add bstraehle/tourofcalifornia-skills`
 
