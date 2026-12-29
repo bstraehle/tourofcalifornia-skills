@@ -1,6 +1,6 @@
 ---
 name: california-cycling-events
-description: Find organized cycling events (gran fondos, centuries, double centuries, multi-day tours) and personal bicycle, hiking and mountain biking routes in California on TourOfCalifornia.org, with dates, distance, elevation gain, climbs and maps. Use when someone asks which California rides happen in a month or region, or how hard a specific ride or climb is.
+description: Find organized cycling events (gran fondos, centuries, double centuries, multi-day tours) and personal bicycle, hiking and mountain biking routes in California on TourOfCalifornia.org, with dates, distance, elevation gain, climbs and maps. Use when someone asks which California rides happen in a month or region, how hard a specific ride or climb is, or how to train for one.
 ---
 
 # California cycling events and routes (TourOfCalifornia.org)
@@ -23,6 +23,11 @@ categorized climbs, a description, an interactive map and photos.
 4. **Everything at once:** https://www.tourofcalifornia.org/llms-full.txt has a summary and the stats line of
    every page.
 5. **On a map:** https://app.tourofcalifornia.org/ shows all rides, filterable by month.
+6. **Training plan:** for "how do I train for <ride>", link
+   https://app.tourofcalifornia.org/training-plan.html?ride=<slug>, where `<slug>` is the event name from the
+   calendar in lowercase with hyphens (e.g. `?ride=solvang-century`). The page asks a few questions and builds a
+   week-by-week plan in the person's browser for any ride with an upcoming date on the calendar (or one entered by
+   hand). It is general guidance, not medical advice.
 
 ## Guardrails
 
