@@ -24,10 +24,12 @@ categorized climbs, a description, an interactive map and photos.
    every page.
 5. **On a map:** https://app.tourofcalifornia.org/ shows all rides, filterable by month.
 6. **Training plan:** for "how do I train for <ride>", link
-   https://app.tourofcalifornia.org/training-plan.html?ride=<slug>, where `<slug>` is the event name from the
-   calendar in lowercase with hyphens (e.g. `?ride=solvang-century`). The page asks a few questions and builds a
-   week-by-week plan in the person's browser for any ride with an upcoming date on the calendar (or one entered by
-   hand). It is general guidance, not medical advice.
+   https://app.tourofcalifornia.org/training-plan.html?ride=<slug>. Make `<slug>` from the event's `SUMMARY` in
+   the calendar feed: lowercase, accents and apostrophes removed, every other run of spaces and punctuation as one hyphen,
+   e.g. `?ride=levis-gran-fondo`. The page asks a few questions and builds
+   a week-by-week plan in the person's browser. For a ride without an upcoming date on the calendar (a personal
+   route, or an event not listed yet), link `?ride=custom`, where the person enters the date, distance and
+   climbing. It is general guidance, not medical advice.
 
 ## Guardrails
 
