@@ -1,6 +1,6 @@
 ---
 name: california-cycling-events
-description: Find organized cycling events (gran fondos, centuries, double centuries, multi-day tours) and personal bicycle, hiking and mountain biking routes in California on TourOfCalifornia.org, with dates, distance, elevation gain, climbs and maps. Use when someone asks which California rides happen in a month or region, how hard a specific ride or climb is, or how to train for one.
+description: Find organized cycling events (gran fondos, centuries, double centuries, multi-day tours) and road cycling, mountain biking, hiking, and climbing routes in California on TourOfCalifornia.org, with dates, distance, elevation gain, climbs and maps. Use when someone asks which California rides happen in a month or region, how hard a specific ride or climb is, or how to train for one.
 ---
 
 # California cycling events and routes (TourOfCalifornia.org)
