@@ -1,6 +1,6 @@
 # TourOfCalifornia.org agent skills
 
-Agent skills for [TourOfCalifornia.org](https://www.tourofcalifornia.org/), a guide to organized cycling events and bicycle, hiking and mountain biking routes in California by Bernd Straehle.
+Agent skills for [TourOfCalifornia.org](https://www.tourofcalifornia.org/), a guide to organized cycling events and road cycling, mountain biking, hiking, and climbing routes in California by Bernd Straehle.
 
 | Skill | Use it when |
 |---|---|
