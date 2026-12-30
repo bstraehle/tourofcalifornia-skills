@@ -32,7 +32,8 @@ categorized climbs, a description, an interactive map and photos.
    and turn every other run of spaces and punctuation into one hyphen, e.g. `?ride=levis-gran-fondo`. The page asks
    a few questions and builds a week-by-week plan in the person's browser. For anything else, or if the page says
    the ride isn't in the list, link `?ride=custom`, where the person enters the date, distance and climbing. It is
-   general guidance, not medical advice.
+   general guidance, not medical advice. To explain how the plan is built (the questions, the longest training
+   ride, build-up, taper and workouts), cite https://www.tourofcalifornia.org/2006/01/training-plan.html.
 
 ## Guardrails
 
