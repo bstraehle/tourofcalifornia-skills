@@ -25,11 +25,11 @@ categorized climbs, a description, an interactive map and photos.
 5. **On a map:** https://app.tourofcalifornia.org/ shows all rides, filterable by month.
 6. **Training planner:** for "how do I train for <ride>", link
    https://app.tourofcalifornia.org/training-plan.html?ride=<slug>. Make `<slug>` from the ride's name: the
-   event's `SUMMARY` in the calendar feed, or, for a one-day ride without a calendar date, its `ride-name` in the map
-   feed https://app.tourofcalifornia.org/index.xml (the person then enters the date they'll ride it). Only markers
-   on the map count: skip markers inside XML comments, rides under 20 or over 250 miles, and multi-day tours
-   (`color="blue"`) except those in https://app.tourofcalifornia.org/tours.json (their number of days; the person
-   enters the start date). Decode XML entities (`&#x27;` is an apostrophe), lowercase the name, remove accents and apostrophes,
+   event's `SUMMARY` in the calendar feed, or, for a ride without a calendar date, its `ride-name` in the map feed
+   https://app.tourofcalifornia.org/index.xml (the person then enters the date they'll ride or start it). Only
+   markers on the map count (skip markers inside XML comments). Without a calendar date, a one-day ride needs 20 to
+   250 miles; a multi-day tour (`color="blue"`) counts only if https://app.tourofcalifornia.org/tours.json lists it
+   (with its number of days), and then needs at most 250 miles a day. Decode XML entities (`&#x27;` is an apostrophe), lowercase the name, remove accents and apostrophes,
    and turn every other run of spaces and punctuation into one hyphen, e.g. `?ride=levis-gran-fondo`. The page asks
    a few questions and builds a week-by-week plan in the person's browser. For anything else, or if the page says
    the ride isn't in the list, link `?ride=custom`, where the person enters the date, distance and climbing. It is
